@@ -1,0 +1,30 @@
+{
+ "id": "./",
+ "name": "Deutsche et Skyjo",
+ "short_name": "Nos jeux",
+ "description": "Deutsche et Skyjo en ligne, entre amis ou contre un bot",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#17604a",
+ "theme_color": "#17604a",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
